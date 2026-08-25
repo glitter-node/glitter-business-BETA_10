@@ -1,0 +1,45 @@
+{
+  "meta": { "is_partial": true, "description": "Latest notice posts with empty fallback" },
+  "id": "home_news",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-section gb-news" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:home.news.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:home.news.title" },
+        {
+          "type": "basic", "name": "A", "props": { "href": "/news", "className": "gb-section-action" },
+          "text": "$t:home.news.more"
+        }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div",
+      "if": "{{(home_news_posts?.data?.data ?? []).length > 0}}",
+      "props": { "className": "gb-news-list gb-home-news-list" },
+      "iteration": { "source": "{{(home_news_posts?.data?.data ?? []).slice(0, 3)}}", "item_var": "post" },
+      "children": [
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-news-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-news-date", "title": "{{post?.created_at ?? ''}}" }, "text": "{{post?.created_at_formatted ?? ''}}" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-news-item-title" }, "text": "{{post?.title ?? ''}}" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div",
+      "if": "{{(home_news_posts?.data?.data ?? []).length === 0 && !home_news_posts?.loading}}",
+      "props": { "className": "gb-news-empty" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-news-empty-label" }, "text": "$t:home.news.empty.label" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-news-empty-title" }, "text": "$t:home.news.empty.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:home.news.empty.description" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "meta": { "is_partial": true, "description": "Service overview" },
+  "id": "services_overview",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-services-section gb-services-overview" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:services.overview.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:services.overview.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:services.overview.description" }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-services-overview-list" },
+      "children": [
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-services-overview-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:services.overview.items.strategy.index" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:services.overview.items.strategy.title" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-service-detail" },
+              "children": [
+                { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:services.overview.items.strategy.description" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-service-support" }, "text": "$t:services.overview.items.strategy.detail" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-services-overview-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:services.overview.items.design.index" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:services.overview.items.design.title" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-service-detail" },
+              "children": [
+                { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:services.overview.items.design.description" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-service-support" }, "text": "$t:services.overview.items.design.detail" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-services-overview-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:services.overview.items.technology.index" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:services.overview.items.technology.title" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-service-detail" },
+              "children": [
+                { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:services.overview.items.technology.description" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-service-support" }, "text": "$t:services.overview.items.technology.detail" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

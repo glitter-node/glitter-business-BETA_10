@@ -1,0 +1,46 @@
+{
+  "meta": { "is_partial": true, "description": "About principles" },
+  "id": "about_principles",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-about-section gb-about-principles" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:about.principles.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:about.principles.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:about.principles.description" }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-about-rows" },
+      "children": [
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-about-row" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:about.principles.items.clarity.index" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:about.principles.items.clarity.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:about.principles.items.clarity.description" }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-about-row" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:about.principles.items.consistency.index" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:about.principles.items.consistency.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:about.principles.items.consistency.description" }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-about-row" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:about.principles.items.continuity.index" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:about.principles.items.continuity.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:about.principles.items.continuity.description" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "meta": { "is_partial": true, "description": "Contact channels guidance without fabricated details" },
+  "id": "contact_channels",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-contact-section gb-contact-channels" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-grid" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:contact.channels.label" },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-section-copy" },
+          "children": [
+            { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:contact.channels.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:contact.channels.description" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-supporting-line" }, "text": "$t:contact.channels.supporting" }
+          ]
+        }
+      ]
+    }
+  ]
+}

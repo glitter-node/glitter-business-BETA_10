@@ -1,0 +1,53 @@
+{
+  "identifier": "glitter-business",
+  "vendor": "Glitter.kr",
+  "name": {
+    "ko": "Glitter Business",
+    "en": "Glitter Business"
+  },
+  "version": "0.1.0-beta.10",
+  "license": "MIT",
+  "description": {
+    "ko": "기업·기관·브랜드·프로젝트 소개 사이트를 빠르게 구축하기 위한 GnuBoard7 범용 비즈니스 템플릿.",
+    "en": "A versatile GnuBoard7 business template for quickly building websites for companies, organizations, brands, and projects."
+  },
+  "type": "user",
+  "locales": ["ko", "en"],
+  "author": {
+    "name": "Glitter.kr",
+    "email": "admin@glitter.kr",
+    "url": "https://glitter.kr"
+  },
+  "release_date": "2026-08-15",
+  "g7_version": ">=7.0.6",
+  "dependencies": {
+    "modules": {
+      "sirsoft-board": ">=1.0.3"
+    },
+    "plugins": {}
+  },
+  "assets": {
+    "css": ["dist/css/components.css"],
+    "js": ["dist/js/components.iife.js"],
+    "fonts": [],
+    "images": []
+  },
+  "components": {
+    "basic": ["div", "a", "button", "h1", "h2", "p", "span", "header", "nav", "main", "footer"],
+    "composite": [],
+    "layout": []
+  },
+  "error_config": {
+    "layouts": {
+      "403": "errors/403",
+      "404": "errors/404",
+      "500": "errors/500"
+    }
+  },
+  "features": {
+    "dark_mode": false,
+    "responsive": true,
+    "multi_language": true,
+    "multi_currency": false
+  }
+}

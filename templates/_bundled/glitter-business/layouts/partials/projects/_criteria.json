@@ -1,0 +1,31 @@
+{
+  "meta": { "is_partial": true, "description": "Case evaluation criteria" },
+  "id": "projects_criteria",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-projects-section gb-project-criteria" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-grid" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:projects.criteria.label" },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-section-copy" },
+          "children": [
+            { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:projects.criteria.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:projects.criteria.description" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-criteria-list" },
+              "children": [
+                { "type": "basic", "name": "Span", "props": { "className": "gb-criteria-item" }, "text": "$t:projects.criteria.items.clarity" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-criteria-item" }, "text": "$t:projects.criteria.items.usability" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-criteria-item" }, "text": "$t:projects.criteria.items.maintainability" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-criteria-item" }, "text": "$t:projects.criteria.items.continuity" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

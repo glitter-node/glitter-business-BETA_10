@@ -1,0 +1,36 @@
+{
+  "name": "@glitter/glitter-business",
+  "version": "0.1.0-beta.10",
+  "description": "Editorial business user template for GnuBoard7",
+  "private": true,
+  "type": "module",
+  "main": "dist/js/components.iife.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "components.json"],
+  "scripts": {
+    "build": "vite build",
+    "build:watch": "vite build --watch",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": ["gnuboard7", "template", "business", "editorial"],
+  "author": "Glitter.kr",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^7.0.4",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^4.0.6"
+  }
+}

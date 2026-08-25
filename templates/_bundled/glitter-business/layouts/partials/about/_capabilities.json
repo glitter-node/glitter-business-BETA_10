@@ -1,0 +1,31 @@
+{
+  "meta": { "is_partial": true, "description": "About capabilities" },
+  "id": "about_capabilities",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-about-section gb-about-capabilities" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-grid" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:about.capabilities.label" },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-section-copy" },
+          "children": [
+            { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:about.capabilities.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:about.capabilities.description" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-capability-list" },
+              "children": [
+                { "type": "basic", "name": "Span", "props": { "className": "gb-capability-item" }, "text": "$t:about.capabilities.items.strategy" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-capability-item" }, "text": "$t:about.capabilities.items.communication" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-capability-item" }, "text": "$t:about.capabilities.items.experience" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-capability-item" }, "text": "$t:about.capabilities.items.operations" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

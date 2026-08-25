@@ -1,0 +1,23 @@
+{
+  "meta": { "is_partial": true, "description": "About statement" },
+  "id": "about_statement",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-about-section gb-about-statement" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-grid" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:about.statement.label" },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-section-copy" },
+          "children": [
+            { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:about.statement.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:about.statement.body_primary" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-about-body" }, "text": "$t:about.statement.body_secondary" }
+          ]
+        }
+      ]
+    }
+  ]
+}

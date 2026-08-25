@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "layout_name": "contact",
+  "permissions": [],
+  "extends": "_user_base",
+  "meta": {
+    "title": "$t:contact.meta_title",
+    "description": "$t:contact.meta_description"
+  },
+  "data_sources": [],
+  "slots": {
+    "content": [
+      { "partial": "partials/contact/_intro.json" },
+      { "partial": "partials/contact/_channels.json" },
+      { "partial": "partials/contact/_information.json" },
+      { "partial": "partials/contact/_prepare.json" },
+      { "partial": "partials/contact/_closing.json" }
+    ]
+  }
+}

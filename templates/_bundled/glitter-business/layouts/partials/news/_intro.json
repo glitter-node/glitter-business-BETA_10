@@ -1,0 +1,18 @@
+{
+  "meta": { "is_partial": true, "description": "News editorial intro" },
+  "id": "news_intro",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-news-intro" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-eyebrow" }, "text": "$t:news.intro.eyebrow" },
+    { "type": "basic", "name": "H1", "props": { "className": "gb-news-title" }, "text": "$t:news.intro.title" },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-news-intro-copy" },
+      "children": [
+        { "type": "basic", "name": "P", "props": { "className": "gb-news-lead" }, "text": "$t:news.intro.description" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-news-context" }, "text": "$t:news.intro.context" }
+      ]
+    }
+  ]
+}

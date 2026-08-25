@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "templateId": "glitter-business",
+  "version": "0.1.0-beta.10",
+  "components": {
+    "basic": [
+      { "name": "Div", "type": "basic", "description": "Generic content container", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "A", "type": "basic", "description": "Anchor link", "path": "src/components/Elements.tsx", "props": { "href": { "type": "string", "required": false }, "className": { "type": "string", "required": false } } },
+      { "name": "Button", "type": "basic", "description": "Interactive button", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "H1", "type": "basic", "description": "Primary heading", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "H2", "type": "basic", "description": "Section heading", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "P", "type": "basic", "description": "Paragraph", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "Span", "type": "basic", "description": "Inline text container", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "Header", "type": "basic", "description": "Site header", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "Nav", "type": "basic", "description": "Navigation landmark", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "Main", "type": "basic", "description": "Main content landmark", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } },
+      { "name": "Footer", "type": "basic", "description": "Site footer", "path": "src/components/Elements.tsx", "props": { "className": { "type": "string", "required": false } } }
+    ],
+    "composite": [],
+    "layout": []
+  }
+}

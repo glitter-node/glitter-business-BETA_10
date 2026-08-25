@@ -1,0 +1,79 @@
+{
+  "meta": { "is_partial": true, "description": "Reference cases" },
+  "id": "projects_cases",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-projects-section gb-project-cases" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:projects.cases.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:projects.cases.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:projects.cases.description" }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-case-list" },
+      "children": [
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-case-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-case-index" }, "text": "$t:projects.cases.items.information.index" },
+            { "type": "basic", "name": "Span", "props": { "className": "gb-case-type" }, "text": "$t:projects.cases.items.information.type" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-case-title" }, "text": "$t:projects.cases.items.information.title" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-case-detail" },
+              "children": [
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.challenge" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.information.challenge" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.approach" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.information.approach" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.outcome" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.information.outcome" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-case-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-case-index" }, "text": "$t:projects.cases.items.brand_content.index" },
+            { "type": "basic", "name": "Span", "props": { "className": "gb-case-type" }, "text": "$t:projects.cases.items.brand_content.type" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-case-title" }, "text": "$t:projects.cases.items.brand_content.title" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-case-detail" },
+              "children": [
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.challenge" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.brand_content.challenge" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.approach" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.brand_content.approach" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.outcome" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.brand_content.outcome" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-case-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-case-index" }, "text": "$t:projects.cases.items.service_guide.index" },
+            { "type": "basic", "name": "Span", "props": { "className": "gb-case-type" }, "text": "$t:projects.cases.items.service_guide.type" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-case-title" }, "text": "$t:projects.cases.items.service_guide.title" },
+            {
+              "type": "basic", "name": "Div", "props": { "className": "gb-case-detail" },
+              "children": [
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.challenge" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.service_guide.challenge" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.approach" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.service_guide.approach" },
+                { "type": "basic", "name": "Span", "props": { "className": "gb-case-label" }, "text": "$t:projects.cases.fields.outcome" },
+                { "type": "basic", "name": "P", "props": { "className": "gb-case-text" }, "text": "$t:projects.cases.items.service_guide.outcome" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

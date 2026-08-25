@@ -1,0 +1,40 @@
+{
+  "meta": { "is_partial": true, "description": "Home hero" },
+  "id": "home_hero",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-hero" },
+  "responsive": { "portable": { "props": { "className": "gb-hero" } } },
+  "children": [
+    {
+      "type": "basic",
+      "name": "Div",
+      "props": { "className": "gb-hero-copy" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-eyebrow" }, "text": "$t:home.hero.eyebrow" },
+        { "type": "basic", "name": "H1", "props": { "className": "gb-hero-title" }, "text": "$t:home.hero.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-hero-description" }, "text": "$t:home.hero.description" },
+        {
+          "type": "basic",
+          "name": "Div",
+          "props": { "className": "gb-hero-actions" },
+          "children": [
+            {
+              "type": "basic",
+              "name": "A",
+              "props": { "href": "/", "className": "gb-primary-action" },
+              "text": "$t:home.hero.primary_action"
+            },
+            {
+              "type": "basic",
+              "name": "A",
+              "props": { "href": "/", "className": "gb-secondary-action" },
+              "text": "$t:home.hero.secondary_action"
+            }
+          ]
+        }
+      ]
+    },
+    { "type": "basic", "name": "Span", "props": { "className": "gb-hero-index" }, "text": "$t:home.hero.index" }
+  ]
+}

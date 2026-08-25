@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "layout_name": "projects",
+  "permissions": [],
+  "extends": "_user_base",
+  "meta": {
+    "title": "$t:projects.meta_title",
+    "description": "$t:projects.meta_description"
+  },
+  "data_sources": [],
+  "slots": {
+    "content": [
+      { "partial": "partials/projects/_intro.json" },
+      { "partial": "partials/projects/_types.json" },
+      { "partial": "partials/projects/_cases.json" },
+      { "partial": "partials/projects/_criteria.json" },
+      { "partial": "partials/projects/_closing.json" }
+    ]
+  }
+}

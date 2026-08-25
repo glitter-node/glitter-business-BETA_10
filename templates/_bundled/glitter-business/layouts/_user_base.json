@@ -1,0 +1,142 @@
+{
+  "version": "1.0.0",
+  "layout_name": "_user_base",
+  "meta": {
+    "title": "$t:brand.name",
+    "description": "$t:brand.description",
+    "is_base": true
+  },
+  "data_sources": [],
+  "components": [
+    {
+      "id": "business_shell",
+      "type": "basic",
+      "name": "Div",
+      "props": { "className": "gb-shell" },
+      "children": [
+        {
+          "id": "site_header",
+          "type": "basic",
+          "name": "Header",
+          "props": { "className": "gb-header" },
+          "children": [
+            {
+              "type": "basic",
+              "name": "Div",
+              "props": { "className": "gb-header-inner" },
+              "children": [
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": { "href": "/", "className": "gb-brand" },
+                  "children": [
+                    { "type": "basic", "name": "Span", "props": { "className": "gb-brand-name" }, "text": "$t:brand.name" }
+                  ]
+                },
+                {
+                  "type": "basic",
+                  "name": "Nav",
+                  "props": { "className": "gb-navigation", "aria-label": "$t:accessibility.primary_navigation" },
+                  "children": [
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": { "href": "/", "className": "gb-nav-link" },
+                      "text": "$t:nav.home"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": { "href": "/about", "className": "gb-nav-link" },
+                      "text": "$t:nav.about"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": { "href": "/services", "className": "gb-nav-link" },
+                      "text": "$t:nav.services"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": { "href": "/projects", "className": "gb-nav-link" },
+                      "text": "$t:nav.projects"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": { "href": "/news", "className": "gb-nav-link" },
+                      "text": "$t:nav.news"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": { "href": "/contact", "className": "gb-nav-link" },
+                      "text": "$t:nav.contact"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "main_content_area",
+          "type": "basic",
+          "name": "Main",
+          "props": { "className": "gb-main" },
+          "children": [
+            { "id": "main_content", "type": "basic", "name": "Div", "slot": "content", "children": [] }
+          ]
+        },
+        {
+          "id": "site_footer",
+          "type": "basic",
+          "name": "Footer",
+          "props": { "className": "gb-footer" },
+          "children": [
+            {
+              "type": "basic",
+              "name": "Div",
+              "props": { "className": "gb-footer-inner" },
+              "children": [
+                {
+                  "type": "basic",
+                  "name": "Div",
+                  "props": { "className": "gb-footer-summary" },
+                  "children": [
+                    { "type": "basic", "name": "Span", "props": { "className": "gb-footer-brand" }, "text": "$t:brand.name" },
+                    { "type": "basic", "name": "P", "props": { "className": "gb-footer-description" }, "text": "$t:footer.description" }
+                  ]
+                },
+                {
+                  "type": "basic",
+                  "name": "Nav",
+                  "props": { "className": "gb-footer-navigation", "aria-label": "$t:accessibility.footer_navigation" },
+                  "children": [
+                    { "type": "basic", "name": "A", "props": { "href": "/", "className": "gb-footer-link" }, "text": "$t:nav.home" },
+                    { "type": "basic", "name": "A", "props": { "href": "/about", "className": "gb-footer-link" }, "text": "$t:nav.about" },
+                    { "type": "basic", "name": "A", "props": { "href": "/services", "className": "gb-footer-link" }, "text": "$t:nav.services" },
+                    { "type": "basic", "name": "A", "props": { "href": "/projects", "className": "gb-footer-link" }, "text": "$t:nav.projects" },
+                    { "type": "basic", "name": "A", "props": { "href": "/news", "className": "gb-footer-link" }, "text": "$t:nav.news" },
+                    { "type": "basic", "name": "A", "props": { "href": "/contact", "className": "gb-footer-link" }, "text": "$t:nav.contact" },
+                    { "type": "basic", "name": "Span", "props": { "className": "gb-footer-identity" }, "text": "$t:footer.site_identity" }
+                  ]
+                },
+                {
+                  "type": "basic",
+                  "name": "Div",
+                  "props": { "className": "gb-footer-meta" },
+                  "children": [
+                    { "type": "basic", "name": "Span", "text": "$t:footer.copyright" },
+                    { "type": "basic", "name": "Span", "text": "$t:footer.tagline" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": { "is_partial": true, "description": "Before-contact preparation guide" },
+  "id": "contact_prepare",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-contact-section gb-contact-prepare" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:contact.prepare.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:contact.prepare.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:contact.prepare.description" }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-prepare-list" },
+      "children": [
+        { "type": "basic", "name": "Div", "props": { "className": "gb-prepare-item" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-prepare-index" }, "text": "$t:contact.prepare.items.purpose.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-prepare-title" }, "text": "$t:contact.prepare.items.purpose.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-prepare-description" }, "text": "$t:contact.prepare.items.purpose.description" }
+        ] },
+        { "type": "basic", "name": "Div", "props": { "className": "gb-prepare-item" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-prepare-index" }, "text": "$t:contact.prepare.items.scope.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-prepare-title" }, "text": "$t:contact.prepare.items.scope.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-prepare-description" }, "text": "$t:contact.prepare.items.scope.description" }
+        ] },
+        { "type": "basic", "name": "Div", "props": { "className": "gb-prepare-item" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-prepare-index" }, "text": "$t:contact.prepare.items.schedule.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-prepare-title" }, "text": "$t:contact.prepare.items.schedule.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-prepare-description" }, "text": "$t:contact.prepare.items.schedule.description" }
+        ] },
+        { "type": "basic", "name": "Div", "props": { "className": "gb-prepare-item" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-prepare-index" }, "text": "$t:contact.prepare.items.links.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-prepare-title" }, "text": "$t:contact.prepare.items.links.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-prepare-description" }, "text": "$t:contact.prepare.items.links.description" }
+        ] }
+      ]
+    }
+  ]
+}

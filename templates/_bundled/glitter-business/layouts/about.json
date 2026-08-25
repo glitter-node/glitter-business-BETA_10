@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "layout_name": "about",
+  "permissions": [],
+  "extends": "_user_base",
+  "meta": {
+    "title": "$t:about.meta_title",
+    "description": "$t:about.meta_description"
+  },
+  "data_sources": [],
+  "slots": {
+    "content": [
+      { "partial": "partials/about/_intro.json" },
+      { "partial": "partials/about/_statement.json" },
+      { "partial": "partials/about/_principles.json" },
+      { "partial": "partials/about/_capabilities.json" },
+      { "partial": "partials/about/_closing.json" }
+    ]
+  }
+}

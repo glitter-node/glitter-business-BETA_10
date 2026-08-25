@@ -1,0 +1,16 @@
+{
+  "meta": { "is_partial": true, "description": "Home closing call to action" },
+  "id": "home_cta",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-cta" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-section-label gb-cta-label" }, "text": "$t:home.cta.label" },
+    { "type": "basic", "name": "H2", "props": { "className": "gb-cta-title" }, "text": "$t:home.cta.title" },
+    { "type": "basic", "name": "P", "props": { "className": "gb-cta-description" }, "text": "$t:home.cta.description" },
+    {
+      "type": "basic", "name": "A", "props": { "href": "/contact", "className": "gb-cta-action" },
+      "text": "$t:home.cta.action"
+    }
+  ]
+}

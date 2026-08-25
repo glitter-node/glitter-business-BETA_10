@@ -1,0 +1,323 @@
+{
+  "brand": {
+    "name": "Glitter Business",
+    "description": "기업과 조직의 이야기를 명확하게 전달하는 비즈니스 템플릿"
+  },
+  "nav": { "home": "홈", "about": "소개", "services": "서비스", "projects": "프로젝트", "news": "소식", "contact": "연락" },
+  "accessibility": { "primary_navigation": "주요 메뉴", "footer_navigation": "하단 메뉴" },
+  "home": {
+    "meta_title": "Glitter Business",
+    "meta_description": "기업·기관·브랜드·프로젝트를 위한 범용 비즈니스 웹사이트 기반",
+    "hero": {
+      "eyebrow": "Editorial Business UI",
+      "index": "Business foundation · 2026",
+      "title": "좋은 비즈니스는 명확한 이야기에서 시작됩니다.",
+      "description": "조직의 목적과 가치, 서비스와 성과를 읽기 쉬운 흐름으로 전달하는 콘텐츠 중심의 웹사이트 기반입니다.",
+      "primary_action": "홈 살펴보기",
+      "secondary_action": "브랜드 소개 보기"
+    },
+    "intro": {
+      "label": "Introduction",
+      "title": "복잡한 정보를 단정한 구조로 정리합니다.",
+      "description": "기업, 기관, 브랜드 또는 프로젝트의 정체성을 충분한 여백과 분명한 위계로 표현합니다.",
+      "supporting": "핵심 메시지부터 세부 정보까지 자연스러운 읽기 흐름을 설계할 수 있습니다."
+    },
+    "services": {
+      "label": "Services",
+      "title": "필요한 역량을 이해하기 쉬운 언어로 소개합니다.",
+      "description": "사이트 목적에 맞게 바꿔 사용할 수 있는 세 가지 서비스 구성 예시입니다.",
+      "more": "서비스 구성 자세히 보기",
+      "items": {
+        "strategy": { "index": "01", "title": "Strategy", "description": "목표와 대상, 핵심 메시지를 정리해 일관된 방향을 세웁니다." },
+        "design": { "index": "02", "title": "Design", "description": "정보의 우선순위를 시각적 위계와 편안한 읽기 경험으로 연결합니다." },
+        "technology": { "index": "03", "title": "Technology", "description": "콘텐츠가 다양한 화면에서 안정적으로 전달되는 기반을 구성합니다." }
+      }
+    },
+    "projects": {
+      "label": "Selected Projects",
+      "title": "다양한 비즈니스 맥락을 담는 프로젝트 구조입니다.",
+      "description": "실제 사례를 등록하기 전에도 콘텐츠 유형과 표현 방식을 검토할 수 있는 중립적인 예시입니다.",
+      "more": "프로젝트 구성 자세히 보기",
+      "items": {
+        "brand_platform": { "category": "Brand System", "title": "Brand Platform", "summary": "브랜드의 관점과 활동을 하나의 흐름으로 전달하는 정보 구조입니다." },
+        "public_information": { "category": "Public Communication", "title": "Public Information Site", "summary": "다양한 이용자가 필요한 정보를 빠르게 찾도록 돕는 콘텐츠 체계입니다." },
+        "digital_service": { "category": "Service Experience", "title": "Digital Service System", "summary": "서비스의 가치와 이용 과정을 명료하게 설명하는 화면 구성입니다." }
+      }
+    },
+    "news": {
+      "label": "Latest News",
+      "title": "새로운 소식을 전하는 자리입니다.",
+      "more": "전체 소식 보기",
+      "empty": {
+        "label": "Newsroom",
+        "title": "새로운 소식을 준비하고 있습니다.",
+        "description": "공개할 이야기가 마련되면 이곳에서 가장 먼저 만나볼 수 있습니다."
+      }
+    },
+    "cta": {
+      "label": "Next Chapter",
+      "title": "명확한 이야기로 다음 장을 시작하세요.",
+      "description": "조직의 고유한 콘텐츠를 담아 오래 읽히는 비즈니스 사이트로 발전시킬 수 있습니다.",
+      "action": "연락 안내 보기"
+    }
+  },
+  "news": {
+    "meta_title": "소식 | Glitter Business",
+    "meta_description": "조직의 공지와 새로운 이야기를 간결한 목록으로 전하는 News 페이지",
+    "intro": {
+      "eyebrow": "News",
+      "title": "새로운 이야기와 중요한 소식을 차분하게 전합니다.",
+      "description": "공지와 업데이트를 날짜와 제목 중심의 명료한 흐름으로 확인할 수 있는 소식 페이지입니다.",
+      "context": "현재 공개 공지 게시판의 콘텐츠를 최신 순서로 보여줍니다."
+    },
+    "list": {
+      "label": "Latest Posts",
+      "title": "최근 소식",
+      "description": "가장 최근에 공개된 공지와 이야기를 모아봅니다."
+    },
+    "empty": {
+      "label": "Newsroom",
+      "title": "새로운 소식을 준비하고 있습니다.",
+      "description": "공개할 이야기가 마련되면 이곳에서 가장 먼저 만나볼 수 있습니다."
+    }
+  },
+  "contact": {
+    "meta_title": "연락 | Glitter Business",
+    "meta_description": "연락 목적과 준비 정보를 명료하게 안내하는 범용 Contact 페이지",
+    "intro": {
+      "eyebrow": "Contact",
+      "title": "좋은 대화는 서로의 맥락을 이해하는 데서 시작됩니다.",
+      "description": "문의의 목적과 필요한 정보를 차분하게 정리해 더 명확한 소통으로 이어지는 연락 안내 페이지입니다.",
+      "context": "조직이 공식적으로 공개한 연락 방법을 중심으로 운영할 수 있는 정보 구조입니다."
+    },
+    "channels": {
+      "label": "Contact Channels",
+      "title": "공식적인 소통 경로를 기준으로 이야기를 시작합니다.",
+      "description": "연락 방법이 공개된 경우 목적에 맞는 채널을 선택하고, 필요한 배경을 함께 전달하면 대화를 효율적으로 이어갈 수 있습니다.",
+      "supporting": "연락처가 공개되지 않은 경우에도 아래 안내를 통해 전달할 내용을 미리 정리할 수 있습니다."
+    },
+    "information": {
+      "label": "Working Information",
+      "title": "대화의 목적을 네 가지 범주로 정리할 수 있습니다.",
+      "description": "각 항목은 특정 조직의 실제 업무를 주장하지 않는 범용적인 소통 분류입니다.",
+      "items": {
+        "general": { "index": "01", "title": "General inquiries", "description": "조직과 사이트에 관한 일반적인 질문이나 확인할 내용을 정리합니다." },
+        "project": { "index": "02", "title": "Project discussions", "description": "프로젝트의 배경, 목표, 범위에 관한 대화의 시작점을 마련합니다." },
+        "partnership": { "index": "03", "title": "Partnership", "description": "함께 검토할 수 있는 협력의 목적과 기대하는 역할을 설명합니다." },
+        "other": { "index": "04", "title": "Other communication", "description": "앞선 범주에 포함되지 않는 주제도 핵심 맥락을 중심으로 전달할 수 있습니다." }
+      }
+    },
+    "prepare": {
+      "label": "Before You Contact",
+      "title": "필요한 맥락을 먼저 정리하면 소통이 더 선명해집니다.",
+      "description": "연락 전에 함께 준비할 수 있는 네 가지 기본 정보입니다.",
+      "items": {
+        "purpose": { "index": "01", "title": "Purpose", "description": "무엇을 확인하거나 함께 논의하려는지 핵심 목적을 정리합니다." },
+        "scope": { "index": "02", "title": "Scope", "description": "관련된 업무와 콘텐츠, 기대하는 범위를 간결하게 설명합니다." },
+        "schedule": { "index": "03", "title": "Schedule", "description": "검토가 필요한 시점과 전체 일정의 중요한 기준을 공유합니다." },
+        "links": { "index": "04", "title": "Relevant links", "description": "이해에 도움이 되는 공개 자료와 참고 경로를 함께 정리합니다." }
+      }
+    },
+    "closing": {
+      "label": "A Shared Context",
+      "title": "명확한 정보는 더 좋은 대화를 위한 출발점이 됩니다.",
+      "description": "조직의 서비스 구조를 살펴보며 어떤 맥락을 함께 전달할지 확인할 수 있습니다.",
+      "action": "서비스 페이지 보기"
+    }
+  },
+  "about": {
+    "meta_title": "소개 | Glitter Business",
+    "meta_description": "조직의 관점, 원칙, 역량을 명료하게 소개하는 범용 About 페이지",
+    "intro": {
+      "eyebrow": "About",
+      "title": "조직을 이해하는 일은 한 문장의 방향에서 시작됩니다.",
+      "description": "기업과 기관, 브랜드와 프로젝트 조직이 자신만의 관점과 일하는 방식을 차분하게 설명할 수 있는 소개 페이지입니다.",
+      "context": "고유한 역사와 사람, 사업 맥락에 맞춰 각 문장을 교체하고 확장할 수 있습니다."
+    },
+    "statement": {
+      "label": "Statement",
+      "title": "무엇을 하는지보다 왜 존재하는지를 먼저 전합니다.",
+      "body_primary": "좋은 소개는 정보를 나열하는 데 그치지 않고 조직이 어떤 변화를 만들고자 하는지 분명하게 보여줍니다.",
+      "body_secondary": "핵심 관점을 중심에 두면 서로 다른 활동과 역량도 하나의 일관된 이야기로 연결됩니다."
+    },
+    "principles": {
+      "label": "Principles",
+      "title": "오래 유지할 수 있는 세 가지 기준입니다.",
+      "description": "조직의 실제 원칙으로 교체해 사용할 수 있는 중립적인 구성 예시입니다.",
+      "items": {
+        "clarity": { "index": "01", "title": "Clarity", "description": "중요한 내용을 먼저 드러내고 누구나 이해할 수 있는 언어를 선택합니다." },
+        "consistency": { "index": "02", "title": "Consistency", "description": "메시지와 경험이 모든 접점에서 같은 방향을 가리키도록 정돈합니다." },
+        "continuity": { "index": "03", "title": "Continuity", "description": "지금의 요구를 해결하면서도 다음 변화에 자연스럽게 대응할 기반을 만듭니다." }
+      }
+    },
+    "capabilities": {
+      "label": "Capabilities",
+      "title": "조직이 설명할 수 있는 범위를 유연하게 담습니다.",
+      "description": "아래 항목은 실제 서비스 목록이 아니라 다양한 조직에 맞춰 편집할 수 있는 정보 분류 예시입니다.",
+      "items": {
+        "strategy": "Strategy",
+        "communication": "Communication",
+        "experience": "Digital Experience",
+        "operations": "Operations"
+      }
+    },
+    "closing": {
+      "label": "In Perspective",
+      "title": "좋은 소개는 조직의 다음 이야기를 위한 기준이 됩니다.",
+      "description": "명확한 관점과 일관된 원칙을 바탕으로 각 조직에 맞는 소개를 완성할 수 있습니다.",
+      "action": "홈으로 돌아가기"
+    }
+  },
+  "services": {
+    "meta_title": "서비스 | Glitter Business",
+    "meta_description": "전략, 디자인, 기술의 범용 서비스 구조와 일하는 방식을 소개하는 Services 페이지",
+    "intro": {
+      "eyebrow": "Services",
+      "title": "필요한 일을 명확한 구조와 실행 가능한 흐름으로 연결합니다.",
+      "description": "조직의 목표를 이해하고 정보를 정리하며 안정적인 경험으로 구현하는 범용 서비스 소개 구조입니다.",
+      "context": "각 범주와 설명은 조직의 실제 역량, 제공 범위, 운영 방식에 맞게 교체할 수 있습니다."
+    },
+    "overview": {
+      "label": "Service Overview",
+      "title": "방향을 세우고, 경험을 설계하고, 지속 가능한 기반을 만듭니다.",
+      "description": "Home의 간결한 소개를 확장해 각 범주가 담당하는 역할과 연결 관계를 설명합니다.",
+      "items": {
+        "strategy": {
+          "index": "01",
+          "title": "Strategy",
+          "description": "목표와 대상, 핵심 메시지 사이의 관계를 정리해 프로젝트의 기준을 만듭니다.",
+          "detail": "콘텐츠 우선순위와 의사결정 원칙을 함께 정의하면 이후 설계와 운영의 일관성을 유지할 수 있습니다."
+        },
+        "design": {
+          "index": "02",
+          "title": "Design",
+          "description": "정보 구조를 명확한 위계와 편안한 읽기 경험으로 전환합니다.",
+          "detail": "표현 방식과 상호작용을 콘텐츠 목적에 맞춰 정돈해 다양한 화면에서도 같은 의미가 전달되게 합니다."
+        },
+        "technology": {
+          "index": "03",
+          "title": "Technology",
+          "description": "구조화된 콘텐츠와 사용자 경험이 안정적으로 작동하는 기술 기반을 구성합니다.",
+          "detail": "현재 요구를 충족하면서도 콘텐츠와 기능이 점진적으로 확장될 수 있는 구현 방식을 선택합니다."
+        }
+      }
+    },
+    "approach": {
+      "label": "Working Approach",
+      "title": "이해에서 개선까지 하나의 흐름으로 이어갑니다.",
+      "description": "실제 프로젝트 성격에 맞게 조정할 수 있는 네 단계의 중립적인 진행 예시입니다.",
+      "items": {
+        "understand": { "index": "01", "title": "Understand", "description": "배경, 목표, 이용자와 제약 조건을 함께 살펴봅니다." },
+        "structure": { "index": "02", "title": "Structure", "description": "핵심 메시지와 콘텐츠 관계를 명료한 체계로 정리합니다." },
+        "build": { "index": "03", "title": "Build", "description": "합의한 구조를 읽기 쉽고 안정적인 경험으로 구현합니다." },
+        "refine": { "index": "04", "title": "Refine", "description": "검토와 피드백을 반영해 표현과 동작의 완성도를 높입니다." }
+      }
+    },
+    "scope": {
+      "label": "Scope",
+      "title": "다양한 조직과 프로젝트 맥락에 적용할 수 있습니다.",
+      "description": "특정 업종에 한정되지 않고 목적과 콘텐츠에 따라 편집할 수 있는 적용 범위 예시입니다.",
+      "items": {
+        "corporate": "Corporate Website",
+        "organization": "Organization Portal",
+        "brand": "Brand Platform",
+        "project": "Project Website",
+        "public_information": "Public Information Site",
+        "landing": "Service Landing Page"
+      }
+    },
+    "closing": {
+      "label": "A Clear Structure",
+      "title": "서비스의 가치는 설명의 구조에서 더 분명해집니다.",
+      "description": "조직을 소개하는 관점과 서비스가 제공하는 역할을 하나의 일관된 이야기로 연결할 수 있습니다.",
+      "action": "소개 페이지 보기"
+    }
+  },
+  "projects": {
+    "meta_title": "프로젝트 | Glitter Business",
+    "meta_description": "프로젝트 유형, 사례 구성, 평가 기준을 보여주는 범용 Projects 페이지",
+    "intro": {
+      "eyebrow": "Projects",
+      "title": "프로젝트는 결과보다 문제를 이해하고 풀어낸 흐름으로 기억됩니다.",
+      "description": "특정 실적을 나열하지 않고도 프로젝트의 배경, 접근 방식, 결과를 명료하게 설명할 수 있는 case-study 기반입니다.",
+      "context": "실제 프로젝트 데이터가 준비되면 같은 정보 구조를 유지한 채 콘텐츠 소스만 교체할 수 있습니다."
+    },
+    "types": {
+      "label": "Project Types",
+      "title": "서로 다른 목적을 담는 세 가지 프로젝트 유형입니다.",
+      "description": "Home에서 소개한 유형을 확장해 각 구조가 어떤 정보와 경험을 담을 수 있는지 설명합니다.",
+      "items": {
+        "brand_platform": {
+          "index": "01", "category": "Brand System", "title": "Brand Platform",
+          "description": "브랜드의 관점, 콘텐츠, 활동을 하나의 일관된 경험으로 연결하는 구조입니다.",
+          "supporting": "정체성과 메시지, 콘텐츠 체계, 지속적인 발행 흐름을 함께 설명할 수 있습니다."
+        },
+        "public_information": {
+          "index": "02", "category": "Public Communication", "title": "Public Information Site",
+          "description": "여러 이용자가 필요한 정보를 쉽게 탐색하고 이해하도록 돕는 구조입니다.",
+          "supporting": "정보 분류, 접근 경로, 반복되는 안내 콘텐츠를 명확하게 정리할 수 있습니다."
+        },
+        "digital_service": {
+          "index": "03", "category": "Service Experience", "title": "Digital Service System",
+          "description": "서비스의 가치와 이용 과정을 단계적인 경험으로 설명하는 구조입니다.",
+          "supporting": "이용 흐름, 주요 기능, 지원 정보와 운영 맥락을 하나의 체계로 연결할 수 있습니다."
+        }
+      }
+    },
+    "cases": {
+      "label": "Selected Cases",
+      "title": "사례를 문제, 접근, 결과의 흐름으로 정리합니다.",
+      "description": "아래 내용은 실제 납품 실적이 아니라 case-study 작성 방식을 보여주는 중립적인 reference 구조입니다.",
+      "fields": { "challenge": "Challenge", "approach": "Approach", "outcome": "Outcome" },
+      "items": {
+        "information": {
+          "index": "Case 01", "type": "Information Architecture", "title": "Multi-department Information Site",
+          "challenge": "부서마다 다른 정보가 흩어져 이용자가 전체 구조를 파악하기 어려운 상황을 가정합니다.",
+          "approach": "공통 주제와 이용 목적을 기준으로 콘텐츠 관계와 탐색 경로를 다시 정리합니다.",
+          "outcome": "다양한 정보를 일관된 기준으로 설명하고 확장할 수 있는 구조를 제시합니다."
+        },
+        "brand_content": {
+          "index": "Case 02", "type": "Content Framework", "title": "Brand Content Platform",
+          "challenge": "브랜드 메시지와 여러 활동이 서로 연결되지 않아 전체 관점이 드러나지 않는 상황을 가정합니다.",
+          "approach": "핵심 관점을 중심으로 소개, 활동, 소식 콘텐츠가 이어지는 발행 체계를 구성합니다.",
+          "outcome": "새로운 콘텐츠가 추가되어도 브랜드의 방향을 유지할 수 있는 표현 기반을 제시합니다."
+        },
+        "service_guide": {
+          "index": "Case 03", "type": "Service Communication", "title": "Digital Service Guide",
+          "challenge": "서비스의 기능은 많지만 이용자가 시작 방법과 다음 단계를 이해하기 어려운 상황을 가정합니다.",
+          "approach": "이용 목적과 단계에 따라 핵심 설명, 행동, 지원 정보를 순서대로 배치합니다.",
+          "outcome": "서비스 이용 흐름을 차분하고 예측 가능한 방식으로 안내하는 구조를 제시합니다."
+        }
+      }
+    },
+    "criteria": {
+      "label": "Evaluation Criteria",
+      "title": "프로젝트를 설명하는 네 가지 구조적 기준입니다.",
+      "description": "표면적인 결과보다 정보와 경험이 어떻게 작동하고 유지되는지 검토하는 관점입니다.",
+      "items": {
+        "clarity": "Clarity",
+        "usability": "Usability",
+        "maintainability": "Maintainability",
+        "continuity": "Continuity"
+      }
+    },
+    "closing": {
+      "label": "From Structure to Practice",
+      "title": "좋은 사례는 다음 프로젝트를 위한 판단 기준이 됩니다.",
+      "description": "서비스의 역할과 프로젝트의 접근 방식을 함께 살펴보면 더 일관된 이야기를 구성할 수 있습니다.",
+      "action": "서비스 페이지 보기"
+    }
+  },
+  "footer": {
+    "description": "조직의 목적과 가치를 차분하고 명료하게 전달하는 범용 비즈니스 웹사이트 기반입니다.",
+    "site_identity": "Business website foundation",
+    "copyright": "© 2026 Glitter.kr",
+    "tagline": "Built for clear business communication"
+  },
+  "errors": {
+    "back_home": "홈으로 돌아가기",
+    "403": { "code": "403", "title": "접근할 수 없습니다.", "description": "이 페이지를 볼 수 있는 권한이 없습니다." },
+    "404": { "code": "404", "title": "페이지를 찾을 수 없습니다.", "description": "요청한 페이지가 없거나 주소가 변경되었습니다." },
+    "500": { "code": "500", "title": "서비스를 불러오지 못했습니다.", "description": "잠시 후 다시 시도해 주세요." }
+  }
+}

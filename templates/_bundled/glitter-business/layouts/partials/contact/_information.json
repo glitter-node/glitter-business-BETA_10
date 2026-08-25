@@ -1,0 +1,42 @@
+{
+  "meta": { "is_partial": true, "description": "General communication categories" },
+  "id": "contact_information",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-contact-section gb-contact-information" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:contact.information.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:contact.information.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:contact.information.description" }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-contact-row-list" },
+      "children": [
+        { "type": "basic", "name": "Div", "props": { "className": "gb-contact-row" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:contact.information.items.general.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-contact-row-title" }, "text": "$t:contact.information.items.general.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:contact.information.items.general.description" }
+        ] },
+        { "type": "basic", "name": "Div", "props": { "className": "gb-contact-row" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:contact.information.items.project.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-contact-row-title" }, "text": "$t:contact.information.items.project.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:contact.information.items.project.description" }
+        ] },
+        { "type": "basic", "name": "Div", "props": { "className": "gb-contact-row" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:contact.information.items.partnership.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-contact-row-title" }, "text": "$t:contact.information.items.partnership.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:contact.information.items.partnership.description" }
+        ] },
+        { "type": "basic", "name": "Div", "props": { "className": "gb-contact-row" }, "children": [
+          { "type": "basic", "name": "Span", "props": { "className": "gb-item-index" }, "text": "$t:contact.information.items.other.index" },
+          { "type": "basic", "name": "H2", "props": { "className": "gb-contact-row-title" }, "text": "$t:contact.information.items.other.title" },
+          { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:contact.information.items.other.description" }
+        ] }
+      ]
+    }
+  ]
+}

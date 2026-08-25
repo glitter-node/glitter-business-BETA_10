@@ -1,0 +1,20 @@
+{
+  "meta": { "is_partial": true, "description": "About introduction" },
+  "id": "about_intro",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-about-intro" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-eyebrow" }, "text": "$t:about.intro.eyebrow" },
+    { "type": "basic", "name": "H1", "props": { "className": "gb-about-title" }, "text": "$t:about.intro.title" },
+    {
+      "type": "basic",
+      "name": "Div",
+      "props": { "className": "gb-about-intro-copy" },
+      "children": [
+        { "type": "basic", "name": "P", "props": { "className": "gb-about-lead" }, "text": "$t:about.intro.description" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-about-context" }, "text": "$t:about.intro.context" }
+      ]
+    }
+  ]
+}

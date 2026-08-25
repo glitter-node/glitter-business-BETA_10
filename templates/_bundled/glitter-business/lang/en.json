@@ -1,0 +1,323 @@
+{
+  "brand": {
+    "name": "Glitter Business",
+    "description": "A business template for telling the stories of companies and organizations with clarity"
+  },
+  "nav": { "home": "Home", "about": "About", "services": "Services", "projects": "Projects", "news": "News", "contact": "Contact" },
+  "accessibility": { "primary_navigation": "Primary navigation", "footer_navigation": "Footer navigation" },
+  "home": {
+    "meta_title": "Glitter Business",
+    "meta_description": "A versatile business website foundation for companies, organizations, brands, and projects",
+    "hero": {
+      "eyebrow": "Editorial Business UI",
+      "index": "Business foundation · 2026",
+      "title": "Good business begins with a clear story.",
+      "description": "A content-first website foundation that presents your purpose, values, services, and achievements in an easy-to-follow narrative.",
+      "primary_action": "Explore the home",
+      "secondary_action": "View the brand story"
+    },
+    "intro": {
+      "label": "Introduction",
+      "title": "Complex information, shaped into a composed structure.",
+      "description": "Express the identity of a company, organization, brand, or project through generous space and clear hierarchy.",
+      "supporting": "Create a natural reading flow from the central message through to supporting detail."
+    },
+    "services": {
+      "label": "Services",
+      "title": "Present essential capabilities in language people understand.",
+      "description": "Three adaptable service examples ready to be shaped around the purpose of a site.",
+      "more": "Explore the service structure",
+      "items": {
+        "strategy": { "index": "01", "title": "Strategy", "description": "Clarify goals, audiences, and key messages to establish a consistent direction." },
+        "design": { "index": "02", "title": "Design", "description": "Turn information priorities into visual hierarchy and a comfortable reading experience." },
+        "technology": { "index": "03", "title": "Technology", "description": "Build a reliable foundation for delivering content across different screens." }
+      }
+    },
+    "projects": {
+      "label": "Selected Projects",
+      "title": "A project structure made for different business contexts.",
+      "description": "Neutral examples for reviewing content types and presentation before publishing real work.",
+      "more": "Explore the project structure",
+      "items": {
+        "brand_platform": { "category": "Brand System", "title": "Brand Platform", "summary": "An information structure that connects a brand's perspective and activities in one narrative." },
+        "public_information": { "category": "Public Communication", "title": "Public Information Site", "summary": "A content system that helps different audiences find the information they need." },
+        "digital_service": { "category": "Service Experience", "title": "Digital Service System", "summary": "A clear screen structure for explaining the value and journey of a service." }
+      }
+    },
+    "news": {
+      "label": "Latest News",
+      "title": "A place for sharing what is new.",
+      "more": "View all news",
+      "empty": {
+        "label": "Newsroom",
+        "title": "New stories are being prepared.",
+        "description": "When there is something ready to share, it will appear here first."
+      }
+    },
+    "cta": {
+      "label": "Next Chapter",
+      "title": "Begin the next chapter with a clear story.",
+      "description": "Shape this foundation with your organization's content into a business site made to be read and remembered.",
+      "action": "View contact guidance"
+    }
+  },
+  "news": {
+    "meta_title": "News | Glitter Business",
+    "meta_description": "A News page presenting organizational notices and updates through a concise editorial list",
+    "intro": {
+      "eyebrow": "News",
+      "title": "Share new stories and important updates with composure.",
+      "description": "A clear news page for reading notices and updates through a simple flow centered on dates and titles.",
+      "context": "Content from the current public notice board appears here in reverse chronological order."
+    },
+    "list": {
+      "label": "Latest Posts",
+      "title": "Recent news",
+      "description": "Browse the latest public notices and stories."
+    },
+    "empty": {
+      "label": "Newsroom",
+      "title": "New stories are being prepared.",
+      "description": "When there is something ready to share, it will appear here first."
+    }
+  },
+  "contact": {
+    "meta_title": "Contact | Glitter Business",
+    "meta_description": "A versatile Contact page for clearly presenting communication purposes and preparation guidance",
+    "intro": {
+      "eyebrow": "Contact",
+      "title": "A good conversation begins with a shared understanding of context.",
+      "description": "An information-first contact page that organizes purpose and supporting details into clearer communication.",
+      "context": "A structure designed around the official communication methods an organization chooses to publish."
+    },
+    "channels": {
+      "label": "Contact Channels",
+      "title": "Begin through an official communication path.",
+      "description": "When a communication method is published, choosing the appropriate channel and sharing useful background can make the conversation more effective.",
+      "supporting": "Even when no contact details are published, the guidance below can help organize what needs to be communicated."
+    },
+    "information": {
+      "label": "Working Information",
+      "title": "Organize the purpose of a conversation into four broad categories.",
+      "description": "These are versatile communication categories, not claims about the work of a particular organization.",
+      "items": {
+        "general": { "index": "01", "title": "General inquiries", "description": "Clarify general questions or information to confirm about an organization and its site." },
+        "project": { "index": "02", "title": "Project discussions", "description": "Establish a starting point around a project's context, goals, and scope." },
+        "partnership": { "index": "03", "title": "Partnership", "description": "Explain the purpose of a possible collaboration and the roles to consider together." },
+        "other": { "index": "04", "title": "Other communication", "description": "Present topics outside the preceding categories through their essential context." }
+      }
+    },
+    "prepare": {
+      "label": "Before You Contact",
+      "title": "A little context makes communication more precise.",
+      "description": "Four foundational details that can be prepared before starting a conversation.",
+      "items": {
+        "purpose": { "index": "01", "title": "Purpose", "description": "State the central question or topic to explore together." },
+        "scope": { "index": "02", "title": "Scope", "description": "Briefly describe the related work, content, and expected boundaries." },
+        "schedule": { "index": "03", "title": "Schedule", "description": "Share relevant timing and the important milestones for consideration." },
+        "links": { "index": "04", "title": "Relevant links", "description": "Gather public references and paths that provide helpful context." }
+      }
+    },
+    "closing": {
+      "label": "A Shared Context",
+      "title": "Clear information creates a better starting point for conversation.",
+      "description": "Review the service structure to consider which context may be useful to share.",
+      "action": "View the Services page"
+    }
+  },
+  "about": {
+    "meta_title": "About | Glitter Business",
+    "meta_description": "A versatile About page for presenting an organization's perspective, principles, and capabilities with clarity",
+    "intro": {
+      "eyebrow": "About",
+      "title": "Understanding an organization begins with one clear direction.",
+      "description": "An introduction page where companies, institutions, brands, and project teams can explain their perspective and way of working with composure.",
+      "context": "Each statement can be replaced and expanded around a distinct history, people, and business context."
+    },
+    "statement": {
+      "label": "Statement",
+      "title": "Begin with why the organization exists, not only what it does.",
+      "body_primary": "A strong introduction goes beyond listing information to show the change an organization intends to create.",
+      "body_secondary": "With a central point of view, different activities and capabilities become one consistent narrative."
+    },
+    "principles": {
+      "label": "Principles",
+      "title": "Three standards made to endure.",
+      "description": "A neutral example structure ready to be replaced with an organization's real principles.",
+      "items": {
+        "clarity": { "index": "01", "title": "Clarity", "description": "Lead with what matters and choose language that people can understand." },
+        "consistency": { "index": "02", "title": "Consistency", "description": "Align messages and experiences so every touchpoint points in the same direction." },
+        "continuity": { "index": "03", "title": "Continuity", "description": "Address present needs while creating a foundation that can adapt to what comes next." }
+      }
+    },
+    "capabilities": {
+      "label": "Capabilities",
+      "title": "A flexible frame for what an organization can explain.",
+      "description": "These are information categories to adapt for different organizations, not a claim of services provided.",
+      "items": {
+        "strategy": "Strategy",
+        "communication": "Communication",
+        "experience": "Digital Experience",
+        "operations": "Operations"
+      }
+    },
+    "closing": {
+      "label": "In Perspective",
+      "title": "A good introduction becomes a standard for the story that follows.",
+      "description": "A distinct point of view and consistent principles provide the foundation for an introduction unique to each organization.",
+      "action": "Return home"
+    }
+  },
+  "services": {
+    "meta_title": "Services | Glitter Business",
+    "meta_description": "A Services page presenting a versatile structure for strategy, design, technology, and ways of working",
+    "intro": {
+      "eyebrow": "Services",
+      "title": "Connect the work that matters through clear structure and an actionable flow.",
+      "description": "A versatile service introduction for understanding goals, organizing information, and delivering a reliable experience.",
+      "context": "Every category and description can be replaced with an organization's actual capabilities, scope, and operating model."
+    },
+    "overview": {
+      "label": "Service Overview",
+      "title": "Set direction, shape the experience, and create a foundation made to last.",
+      "description": "A fuller view of the roles and relationships introduced briefly in the Home services section.",
+      "items": {
+        "strategy": {
+          "index": "01",
+          "title": "Strategy",
+          "description": "Organize goals, audiences, and key messages into shared standards for a project.",
+          "detail": "Defining content priorities and decision principles together helps maintain consistency through design and operation."
+        },
+        "design": {
+          "index": "02",
+          "title": "Design",
+          "description": "Turn information structure into clear hierarchy and a comfortable reading experience.",
+          "detail": "Align expression and interaction with the purpose of the content so its meaning remains consistent across screens."
+        },
+        "technology": {
+          "index": "03",
+          "title": "Technology",
+          "description": "Create the technical foundation for structured content and dependable user experiences.",
+          "detail": "Choose an implementation that meets current needs while allowing content and functionality to grow over time."
+        }
+      }
+    },
+    "approach": {
+      "label": "Working Approach",
+      "title": "Move through one connected flow, from understanding to refinement.",
+      "description": "A neutral four-stage example ready to be adjusted around the nature of a real project.",
+      "items": {
+        "understand": { "index": "01", "title": "Understand", "description": "Examine the context, goals, audiences, and constraints together." },
+        "structure": { "index": "02", "title": "Structure", "description": "Organize key messages and content relationships into a clear system." },
+        "build": { "index": "03", "title": "Build", "description": "Turn the agreed structure into a readable and reliable experience." },
+        "refine": { "index": "04", "title": "Refine", "description": "Apply review and feedback to strengthen expression and behavior." }
+      }
+    },
+    "scope": {
+      "label": "Scope",
+      "title": "Adapt the structure to different organizations and project contexts.",
+      "description": "Example applications that can be edited around purpose and content without being tied to a specific industry.",
+      "items": {
+        "corporate": "Corporate Website",
+        "organization": "Organization Portal",
+        "brand": "Brand Platform",
+        "project": "Project Website",
+        "public_information": "Public Information Site",
+        "landing": "Service Landing Page"
+      }
+    },
+    "closing": {
+      "label": "A Clear Structure",
+      "title": "The value of a service becomes clearer through the way it is explained.",
+      "description": "Connect an organization's point of view and the role of its services in one consistent narrative.",
+      "action": "View the About page"
+    }
+  },
+  "projects": {
+    "meta_title": "Projects | Glitter Business",
+    "meta_description": "A versatile Projects page presenting project types, reference cases, and evaluation criteria",
+    "intro": {
+      "eyebrow": "Projects",
+      "title": "Projects are remembered through the way a problem was understood and resolved.",
+      "description": "A case-study foundation for explaining context, approach, and outcome without relying on a list of specific achievements.",
+      "context": "When real project data is ready, the same information structure can remain while the content source changes."
+    },
+    "types": {
+      "label": "Project Types",
+      "title": "Three project types shaped around different purposes.",
+      "description": "A fuller explanation of the types introduced on Home and the information and experiences each can contain.",
+      "items": {
+        "brand_platform": {
+          "index": "01", "category": "Brand System", "title": "Brand Platform",
+          "description": "A structure connecting a brand's point of view, content, and activity through one consistent experience.",
+          "supporting": "It can present identity, messaging, content systems, and an ongoing publishing flow together."
+        },
+        "public_information": {
+          "index": "02", "category": "Public Communication", "title": "Public Information Site",
+          "description": "A structure that helps different audiences navigate and understand the information they need.",
+          "supporting": "It can clarify information categories, access paths, and recurring guidance content."
+        },
+        "digital_service": {
+          "index": "03", "category": "Service Experience", "title": "Digital Service System",
+          "description": "A structure explaining service value and usage through a progressive experience.",
+          "supporting": "It can connect user journeys, key features, support information, and operational context."
+        }
+      }
+    },
+    "cases": {
+      "label": "Selected Cases",
+      "title": "Structure each case through challenge, approach, and outcome.",
+      "description": "These are neutral reference structures for writing case studies, not claims of delivered work.",
+      "fields": { "challenge": "Challenge", "approach": "Approach", "outcome": "Outcome" },
+      "items": {
+        "information": {
+          "index": "Case 01", "type": "Information Architecture", "title": "Multi-department Information Site",
+          "challenge": "Consider information distributed across departments, making the overall structure difficult to understand.",
+          "approach": "Reorganize content relationships and navigation paths around shared topics and audience intent.",
+          "outcome": "Present a structure where varied information can be explained and expanded through consistent standards."
+        },
+        "brand_content": {
+          "index": "Case 02", "type": "Content Framework", "title": "Brand Content Platform",
+          "challenge": "Consider brand messages and activities that remain disconnected, obscuring the overall point of view.",
+          "approach": "Create a publishing system where introductions, activities, and news connect around a central perspective.",
+          "outcome": "Present an expressive foundation that preserves direction as new content is added."
+        },
+        "service_guide": {
+          "index": "Case 03", "type": "Service Communication", "title": "Digital Service Guide",
+          "challenge": "Consider a feature-rich service where people struggle to understand how to begin and what comes next.",
+          "approach": "Order essential explanations, actions, and support information around intent and stage of use.",
+          "outcome": "Present a structure that guides the service journey in a calm and predictable way."
+        }
+      }
+    },
+    "criteria": {
+      "label": "Evaluation Criteria",
+      "title": "Four structural criteria for explaining a project.",
+      "description": "A perspective for reviewing how information and experiences work and endure beyond surface-level results.",
+      "items": {
+        "clarity": "Clarity",
+        "usability": "Usability",
+        "maintainability": "Maintainability",
+        "continuity": "Continuity"
+      }
+    },
+    "closing": {
+      "label": "From Structure to Practice",
+      "title": "A good case becomes a standard for the project that follows.",
+      "description": "Reviewing the role of services together with a project's approach creates a more consistent narrative.",
+      "action": "View the Services page"
+    }
+  },
+  "footer": {
+    "description": "A versatile business website foundation for communicating purpose and value with calm clarity.",
+    "site_identity": "Business website foundation",
+    "copyright": "© 2026 Glitter.kr",
+    "tagline": "Built for clear business communication"
+  },
+  "errors": {
+    "back_home": "Return home",
+    "403": { "code": "403", "title": "Access is not available.", "description": "You do not have permission to view this page." },
+    "404": { "code": "404", "title": "Page not found.", "description": "The requested page does not exist or its address has changed." },
+    "500": { "code": "500", "title": "The service could not be loaded.", "description": "Please try again in a moment." }
+  }
+}

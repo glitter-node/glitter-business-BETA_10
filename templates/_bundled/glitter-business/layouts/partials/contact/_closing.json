@@ -1,0 +1,16 @@
+{
+  "meta": { "is_partial": true, "description": "Contact closing section" },
+  "id": "contact_closing",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-contact-closing" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:contact.closing.label" },
+    { "type": "basic", "name": "H2", "props": { "className": "gb-contact-closing-title" }, "text": "$t:contact.closing.title" },
+    { "type": "basic", "name": "P", "props": { "className": "gb-contact-closing-description" }, "text": "$t:contact.closing.description" },
+    {
+      "type": "basic", "name": "A", "props": { "href": "/services", "className": "gb-section-action gb-contact-services-action" },
+      "text": "$t:contact.closing.action"
+    }
+  ]
+}

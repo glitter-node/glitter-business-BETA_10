@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "layout_name": "news",
+  "permissions": [],
+  "extends": "_user_base",
+  "meta": {
+    "title": "$t:news.meta_title",
+    "description": "$t:news.meta_description"
+  },
+  "data_sources": [
+    {
+      "id": "news_posts",
+      "type": "api",
+      "endpoint": "/api/modules/sirsoft-board/boards/news/posts?per_page=10",
+      "method": "GET",
+      "auto_fetch": true,
+      "loading_strategy": "progressive",
+      "fallback": { "data": { "data": [], "pagination": {}, "board": null, "abilities": {} } }
+    }
+  ],
+  "slots": {
+    "content": [
+      { "partial": "partials/news/_intro.json" },
+      { "partial": "partials/news/_list.json" }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "meta": { "is_partial": true, "description": "Notice-backed news list with empty fallback" },
+  "id": "news_list",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-news-page-section" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:news.list.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:news.list.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:news.list.description" }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div",
+      "if": "{{(news_posts?.data?.data ?? []).length > 0}}",
+      "props": { "className": "gb-news-list" },
+      "iteration": { "source": "{{news_posts?.data?.data ?? []}}", "item_var": "post" },
+      "children": [
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-news-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-news-date", "title": "{{post?.created_at ?? ''}}" }, "text": "{{post?.created_at_formatted ?? ''}}" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-news-item-title" }, "text": "{{post?.title ?? ''}}" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div",
+      "if": "{{(news_posts?.data?.data ?? []).length === 0 && !news_posts?.loading}}",
+      "props": { "className": "gb-news-empty gb-news-page-empty" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-news-empty-label" }, "text": "$t:news.empty.label" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-news-empty-title" }, "text": "$t:news.empty.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:news.empty.description" }
+      ]
+    }
+  ]
+}

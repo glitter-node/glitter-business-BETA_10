@@ -1,0 +1,18 @@
+{
+  "meta": { "is_partial": true, "description": "Services introduction" },
+  "id": "services_intro",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-services-intro" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-eyebrow" }, "text": "$t:services.intro.eyebrow" },
+    { "type": "basic", "name": "H1", "props": { "className": "gb-services-title" }, "text": "$t:services.intro.title" },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-services-intro-copy" },
+      "children": [
+        { "type": "basic", "name": "P", "props": { "className": "gb-services-lead" }, "text": "$t:services.intro.description" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-services-context" }, "text": "$t:services.intro.context" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": { "is_partial": true, "description": "Projects introduction" },
+  "id": "projects_intro",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-projects-intro" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-eyebrow" }, "text": "$t:projects.intro.eyebrow" },
+    { "type": "basic", "name": "H1", "props": { "className": "gb-projects-title" }, "text": "$t:projects.intro.title" },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-projects-intro-copy" },
+      "children": [
+        { "type": "basic", "name": "P", "props": { "className": "gb-projects-lead" }, "text": "$t:projects.intro.description" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-projects-context" }, "text": "$t:projects.intro.context" }
+      ]
+    }
+  ]
+}

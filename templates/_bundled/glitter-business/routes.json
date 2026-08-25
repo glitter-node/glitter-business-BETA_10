@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "description": "glitter-business 사용자 템플릿 라우트 정의",
+  "routes": [
+    {
+      "path": "/",
+      "layout": "home",
+      "auth_required": false,
+      "meta": {
+        "title": "$t:home.meta_title"
+      }
+    },
+    {
+      "path": "/about",
+      "layout": "about",
+      "auth_required": false,
+      "meta": {
+        "title": "$t:about.meta_title"
+      }
+    },
+    {
+      "path": "/services",
+      "layout": "services",
+      "auth_required": false,
+      "meta": {
+        "title": "$t:services.meta_title"
+      }
+    },
+    {
+      "path": "/projects",
+      "layout": "projects",
+      "auth_required": false,
+      "meta": {
+        "title": "$t:projects.meta_title"
+      }
+    },
+    {
+      "path": "/news",
+      "layout": "news",
+      "auth_required": false,
+      "meta": {
+        "title": "$t:news.meta_title"
+      }
+    },
+    {
+      "path": "/contact",
+      "layout": "contact",
+      "auth_required": false,
+      "meta": {
+        "title": "$t:contact.meta_title"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "meta": { "is_partial": true, "description": "Selected project patterns" },
+  "id": "home_projects",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-section gb-projects" },
+  "children": [
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-section-heading" },
+      "children": [
+        { "type": "basic", "name": "Span", "props": { "className": "gb-section-label" }, "text": "$t:home.projects.label" },
+        { "type": "basic", "name": "H2", "props": { "className": "gb-section-title" }, "text": "$t:home.projects.title" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-section-description" }, "text": "$t:home.projects.description" },
+        {
+          "type": "basic", "name": "A", "props": { "href": "/projects", "className": "gb-section-action gb-projects-action" },
+          "text": "$t:home.projects.more"
+        }
+      ]
+    },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-project-list" },
+      "children": [
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-project-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-project-category" }, "text": "$t:home.projects.items.brand_platform.category" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:home.projects.items.brand_platform.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:home.projects.items.brand_platform.summary" }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-project-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-project-category" }, "text": "$t:home.projects.items.public_information.category" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:home.projects.items.public_information.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:home.projects.items.public_information.summary" }
+          ]
+        },
+        {
+          "type": "basic", "name": "Div", "props": { "className": "gb-project-item" },
+          "children": [
+            { "type": "basic", "name": "Span", "props": { "className": "gb-project-category" }, "text": "$t:home.projects.items.digital_service.category" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-title" }, "text": "$t:home.projects.items.digital_service.title" },
+            { "type": "basic", "name": "P", "props": { "className": "gb-item-summary" }, "text": "$t:home.projects.items.digital_service.summary" }
+          ]
+        }
+      ]
+    }
+  ]
+}

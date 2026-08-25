@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "layout_name": "services",
+  "permissions": [],
+  "extends": "_user_base",
+  "meta": {
+    "title": "$t:services.meta_title",
+    "description": "$t:services.meta_description"
+  },
+  "data_sources": [],
+  "slots": {
+    "content": [
+      { "partial": "partials/services/_intro.json" },
+      { "partial": "partials/services/_overview.json" },
+      { "partial": "partials/services/_approach.json" },
+      { "partial": "partials/services/_scope.json" },
+      { "partial": "partials/services/_closing.json" }
+    ]
+  }
+}

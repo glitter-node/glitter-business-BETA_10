@@ -1,0 +1,18 @@
+{
+  "meta": { "is_partial": true, "description": "Contact editorial intro" },
+  "id": "contact_intro",
+  "type": "basic",
+  "name": "Div",
+  "props": { "className": "gb-contact-intro" },
+  "children": [
+    { "type": "basic", "name": "Span", "props": { "className": "gb-eyebrow" }, "text": "$t:contact.intro.eyebrow" },
+    { "type": "basic", "name": "H1", "props": { "className": "gb-contact-title" }, "text": "$t:contact.intro.title" },
+    {
+      "type": "basic", "name": "Div", "props": { "className": "gb-contact-intro-copy" },
+      "children": [
+        { "type": "basic", "name": "P", "props": { "className": "gb-contact-lead" }, "text": "$t:contact.intro.description" },
+        { "type": "basic", "name": "P", "props": { "className": "gb-contact-context" }, "text": "$t:contact.intro.context" }
+      ]
+    }
+  ]
+}
